@@ -1,0 +1,54 @@
+[
+    {
+        "nom": "Cal",
+        "cognom": "Aurilla",
+        "naixement": "1998-10-10",
+        "correu": "calfukshos@hotmail.com",
+        "usuari": "CalGoat",
+        "carrer": "Casa",
+        "poblacio": "Vice City",
+        "codiPostal": "04201",
+        "tipusClient": "particular",
+        "origen": "amic",
+        "bulleti": ""
+    },
+    {
+        "nom": "Donnie",
+        "cognom": "Piggy",
+        "naixement": "1982-03-05",
+        "correu": "calfukshos@hotmail.com",
+        "usuari": "DonnieNoRacks",
+        "carrer": "Casa",
+        "poblacio": "Vice City",
+        "codiPostal": "04201",
+        "tipusClient": "particular",
+        "origen": "amic",
+        "bulleti": ""
+    },
+    {
+        "nom": "Alejandra",
+        "cognom": "De Vega",
+        "naixement": "1900-04-20",
+        "correu": "alejandradevega.prof@jviladoms.cat",
+        "usuari": "AleProfe",
+        "carrer": "Jviladoms",
+        "poblacio": "Sabadell",
+        "codiPostal": "08199",
+        "tipusClient": "particular",
+        "origen": "web",
+        "bulleti": ""
+    },
+    {
+        "nom": "Pau",
+        "cognom": "Garcia",
+        "naixement": "2007-12-06",
+        "correu": "pauprueba@gmail.com",
+        "usuari": "paugm",
+        "carrer": "Av Can pallás",
+        "poblacio": "Sant quirze",
+        "codiPostal": "08192",
+        "tipusClient": "particular",
+        "origen": "xarxes",
+        "bulleti": ""
+    }
+]

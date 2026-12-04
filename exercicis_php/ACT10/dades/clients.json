@@ -1,0 +1,16 @@
+[
+    {
+        "nom": "Pau",
+        "cognoms": "",
+        "correu": "pgm@prueba.com",
+        "telefon": "",
+        "poblacio": "Sant quirze"
+    },
+    {
+        "nom": "Pau",
+        "cognoms": "",
+        "correu": "pgm@prueba.com",
+        "telefon": "66666666666",
+        "poblacio": "Sant quirze"
+    }
+]
